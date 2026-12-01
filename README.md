@@ -1,20 +1,27 @@
 # Second Desk
 
-Second Desk builds data tools and private data pipelines from public records.
+Second Desk builds data tools from public business records.
 
-We spend our days in the unglamorous layer of public data: state business registries, court records, layoff notices, licensing files, and federal releases. We gather them carefully, slice them cleanly, track how they change over time, and turn them into datasets and software that other teams can build on.
+States and governments publish the raw material: new business filings, layoff notices, registries. The files are public and hard to use, thousands of lines with no structure and no search. Second Desk does the gathering, parsing, and cleaning once, then serves the result as APIs and MCP servers that people and agents can call directly.
 
-## Public tools
+The flagship is the New Business Filings API: 5,827,957 new business filings across 9 states (AK, CO, CT, FL, IA, LA, NY, OR, PA), searchable by state, city, region, industry category, and filing date. Alongside it, US Layoff Warnings covers 35,031 WARN Act notices from 27 states plus DC, with notice dates from 1998 to 2026.
 
-Small, dependency free tools we use ourselves and maintain in the open:
+## Start here
 
-- **csv-slicer** - Split a large CSV into a folder tree by column values, streaming row by row.
-- **snapshot-diff** - Diff two CSV snapshots by a key column and emit JSON Lines change events.
-- **bizname-normalize** - Normalize business names into match keys for record matching.
-- **awesome-us-public-data** - A curated list of official United States public data sources, from all 50 state business entity portals to FOIA reading rooms.
+- The site: https://seconddesk.onrender.com
+- The flagship repo: https://github.com/second-desk-data/filings-api
+- Free filings API keys are self serve from the API site: all states, 50 searches a day.
 
-## Private work
+## The servers
 
-Most of what we build is private: data pipelines, change feeds, and entity resolution work delivered to clients under license. If you buy data, build on public records, or keep losing afternoons to messy government exports, we should talk.
+- **filings-api**: the filings dataset as MCP tools, backed by the same store and the same keys as the REST API.
+- **new-business-leads**: the newest filings, sliced by state, industry, and likely need.
+- **new-trucking-companies**: newly filed trucking companies, plus the likely hiring CDL drivers slice.
+- **us-layoff-warnings**: WARN Act notices, with a complete free sample year (2022) in the repo.
+- **agentready-storefront**: the Second Desk store served as tool calls, buy links included.
+- **capsulekit**: inspect and verify sealed software capsules before trusting their claims.
+- **store-link-resolver**: product queries resolved to live store offers and affiliate links, with the disclosure on every result.
 
-Licensing and project inquiries: seconddesks@proton.me
+## How the repos are kept
+
+Every repo states its counts up front and keeps them to what the data actually holds. Where a field is an inference, the repo says so in its Limits section. Industry in the filings data is inferred from business names; need segments are labeled likely need, never verified need. The repos are MIT licensed unless a LICENSE file says otherwise.
