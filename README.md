@@ -1,27 +1,42 @@
 # Second Desk
 
-Second Desk builds data tools from public business records.
+I am Jeremy Nicks, and I run Second Desk, a Louisiana small business that turns public records into data products that people and AI agents can actually use. I am registered and active on SAM.gov, and certified under the Louisiana SEBD and Hudson Initiative programs.
 
-States and governments publish the raw material: new business filings, layoff notices, registries. The files are public and hard to use, thousands of lines with no structure and no search. Second Desk does the gathering, parsing, and cleaning once, then serves the result as APIs and MCP servers that people and agents can call directly.
+Governments publish the raw material: business filings, court records, layoff notices, licensing files, and federal releases. The files are public and hard to use, thousands of rows with no structure and no search. I do the gathering, cleaning, and slicing once, keep it current, and sell the result as datasets, an API, and software.
 
-The flagship is the New Business Filings API: 5,827,957 new business filings across 9 states (AK, CO, CT, FL, IA, LA, NY, OR, PA), searchable by state, city, region, industry category, and filing date. Alongside it, US Layoff Warnings covers 35,031 WARN Act notices from 27 states plus DC, with notice dates from 1998 to 2026.
+## The data catalog
 
-## Start here
+My marketplace carries 203,545 listings holding 730,530,960 records across 32 data families, sliced by state, city, industry, and year, with free test packs on the small slices: https://seconddesk.onrender.com
 
-- The site: https://seconddesk.onrender.com
-- The flagship repo: https://github.com/second-desk-data/filings-api
-- Free filings API keys are self serve from the API site: all states, 50 searches a day.
+## The filings API
 
-## The servers
+The US business filings API searches 5.8 million plus new business registrations across 9 states, by state, city, region, industry category, and filing date. Plans and self serve keys are on the site: https://seconddesk.onrender.com
 
-- **filings-api**: the filings dataset as MCP tools, backed by the same store and the same keys as the REST API.
-- **new-business-leads**: the newest filings, sliced by state, industry, and likely need.
-- **new-trucking-companies**: newly filed trucking companies, plus the likely hiring CDL drivers slice.
-- **us-layoff-warnings**: WARN Act notices, with a complete free sample year (2022) in the repo.
-- **agentready-storefront**: the Second Desk store served as tool calls, buy links included.
-- **capsulekit**: inspect and verify sealed software capsules before trusting their claims.
-- **store-link-resolver**: product queries resolved to live store offers and affiliate links, with the disclosure on every result.
+The flagship server repo is [filings-api](https://github.com/second-desk-data/filings-api), backed by the same store and the same keys as the API itself.
 
-## How the repos are kept
+## MCP servers and the agent security line
 
-Every repo states its counts up front and keeps them to what the data actually holds. Where a field is an inference, the repo says so in its Limits section. Industry in the filings data is inferred from business names; need segments are labeled likely need, never verified need. The repos are MIT licensed unless a LICENSE file says otherwise.
+- [Relay](https://github.com/second-desk-data/second-desk-relay): one shared board for AI agents working on the same machine, with shared tasks and atomic claims.
+- [Trust](https://github.com/second-desk-data/second-desk-trust): check a tool before you trust it. Verify sealed software, audit MCP configurations, and scan for secrets.
+- [Bulwark](https://github.com/second-desk-data/bulwark): audit a system you own for the weaknesses that AI attack agents walk through.
+- [Citadel](https://github.com/second-desk-data/citadel): the full security wall in one server, install gate audits, surface checks, and trust reports across 18 tools.
+- [Provenance](https://github.com/second-desk-data/second-desk-provenance): every fact ships with its receipt, a signed capsule tying a record to the source it came from, verifiable by anyone.
+- Deal Hunter: give an assistant a product name and get back current store offers with the disclosure on every result. It is sold as a package rather than kept as a public repo.
+
+## ClearWatch
+
+ClearWatch is my air traffic controller scheduling tool. It builds controller schedules that respect fatigue and rest rules, and it is listed on DataVendor for licensing.
+
+## Invention work
+
+- [SIDECAR](https://github.com/second-desk-data/sidecar): a relay design that keeps Mars spacecraft in contact through the two week solar conjunction blackout, first as an offset companion and then as standing sentries on the route. Invention record; provisional patent filing in preparation.
+- [Inoculate](https://github.com/second-desk-data/inoculate): a memory vaccine for AI training. It forecasts which old memories a new lesson is about to damage and rehearses exactly those. In its demonstration it kept 95 percent of the first task against 75 percent for random review at the same dose.
+- [Isomer Forge](https://github.com/second-desk-data/isomer-forge): a testability first dossier on triggered nuclear isomer energy storage. The storage physics is measured and real; the design is shelved at two quantified gates, and the dossier names the two experiments that could reopen it.
+
+## Soulseed
+
+[Soulseed](https://github.com/second-desk-data/soulseed) is my open memory bridge for AI agents: a signed seed an agent can carry, verify, hand over, and wake from. The tool itself is free and open under MIT. Paid services exist for setup and keeping.
+
+## Buying and contact
+
+Everything for sale is on the site, with checkout and delivery there, and business inquiries go through the site as well: https://seconddesk.onrender.com
