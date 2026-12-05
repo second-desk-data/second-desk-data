@@ -40,3 +40,4 @@ ClearWatch is my air traffic controller scheduling tool. It builds controller sc
 ## Buying and contact
 
 Everything for sale is on the site, with checkout and delivery there, and business inquiries go through the site as well: https://seconddesk.onrender.com
+My store is at [deskside.gumroad.com](https://deskside.gumroad.com)
